@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -13,6 +14,7 @@
       position: relative;
       overflow: hidden;
     }
+
     .content-hero::before {
       content: '💥';
       position: absolute;
@@ -24,6 +26,7 @@
       pointer-events: none;
       filter: blur(2px);
     }
+
     .phase-card {
       background: var(--panel);
       border: 1px solid var(--edge);
@@ -35,6 +38,7 @@
       gap: 1.25rem;
       align-items: start;
     }
+
     .phase-time {
       font-family: var(--font-mono);
       font-size: 0.7rem;
@@ -42,11 +46,13 @@
       line-height: 1.4;
       padding-top: 0.1rem;
     }
+
     .phase-name {
       font-weight: 600;
       color: var(--text);
       margin-bottom: 0.3rem;
     }
+
     .phase-desc {
       font-size: 0.88rem;
       color: var(--text-dim);
@@ -54,223 +60,235 @@
     }
   </style>
 </head>
+
 <body>
-<main class="page-main">
+  <main class="page-main">
 
-  <header class="content-hero">
-    <div style="max-width:1200px;margin:0 auto;padding:0 2rem 4rem;">
-      <div class="page-eyebrow">
-        <span>🔭</span> Cosmología · Teoría del Origen del Universo
-      </div>
-      <h1>Teoría del <em>Big Bang</em></h1>
-      <p class="lead">
-        Hace 13,800 millones de años, toda la materia, energía, espacio y tiempo del universo
-        estaban comprimidos en un punto de densidad infinita. En una fracción de segundo,
-        esa singularidad comenzó a expandirse — y nunca se detuvo.
-      </p>
-    </div>
-  </header>
-
-  <div class="article-body">
-    <article class="article-content">
-
-      <div class="stats-row">
-        <div class="stat-card">
-          <div class="stat-num">13.8</div>
-          <div class="stat-label">Mil millones de años</div>
+    <header class="content-hero">
+      <div style="max-width:1200px;margin:0 auto;padding:0 2rem 4rem;">
+        <div class="page-eyebrow">
+          <span>🔭</span> Cosmología · Teoría del Origen del Universo
         </div>
-        <div class="stat-card">
-          <div class="stat-num">10⁻⁴³</div>
-          <div class="stat-label">s · Era de Planck</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-num">380k</div>
-          <div class="stat-label">Años · 1er Átomo</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-num">96%</div>
-          <div class="stat-label">Universo oscuro</div>
-        </div>
-      </div>
-
-      <h2>¿Qué es el Big Bang?</h2>
-      <p>
-        La Teoría del Big Bang es el modelo cosmológico estándar que explica el origen
-        y evolución del universo. No describe una explosión en el espacio, sino la
-        <strong>expansión del propio espacio-tiempo</strong> desde un estado de densidad y
-        temperatura extremadamente altas.
-      </p>
-      <p>
-        La evidencia más sólida en su favor incluye la expansión del universo (Ley de Hubble),
-        la radiación cósmica de fondo de microondas (CMB) y la abundancia observada de
-        hidrógeno y helio en el cosmos.
-      </p>
-
-      <div class="callout amber">
-        <div class="callout-label">💡 Dato clave</div>
-        <p>
-          El astrónomo Edwin Hubble descubrió en 1929 que las galaxias se alejan entre sí
-          a velocidades proporcionales a su distancia — la primera evidencia observacional
-          de un universo en expansión.
+        <h1>Teoría del <em>Big Bang</em></h1>
+        <p class="lead">
+          Hace 13,800 millones de años, toda la materia, energía, espacio y tiempo del universo
+          estaban comprimidos en un punto de densidad infinita. En una fracción de segundo,
+          esa singularidad comenzó a expandirse — y nunca se detuvo.
         </p>
       </div>
+    </header>
 
-      <h2>Fases del universo temprano</h2>
-      <p>
-        Desde el primer instante hasta la formación de los primeros átomos, el universo
-        atravesó etapas de enfriamiento progresivo que dieron lugar a la materia y,
-        eventualmente, a los elementos necesarios para la vida.
-      </p>
+    <div class="article-body">
+      <article class="article-content">
 
-      <div class="phase-card">
-        <div class="phase-time">t = 10⁻⁴³ s<br>T ≈ 10³² K</div>
-        <div>
-          <div class="phase-name">Era de Planck</div>
-          <p class="phase-desc">Las cuatro fuerzas fundamentales estaban unificadas. Las leyes de la física como las conocemos no aplicaban. Es el límite de nuestro conocimiento teórico.</p>
+        <div class="stats-row">
+          <div class="stat-card">
+            <div class="stat-num">13.8</div>
+            <div class="stat-label">Mil millones de años</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">10⁻⁴³</div>
+            <div class="stat-label">s · Era de Planck</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">380k</div>
+            <div class="stat-label">Años · 1er Átomo</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">96%</div>
+            <div class="stat-label">Universo oscuro</div>
+          </div>
         </div>
-      </div>
 
-      <div class="phase-card">
-        <div class="phase-time">t = 10⁻³⁶ s</div>
-        <div>
-          <div class="phase-name">Inflación cósmica</div>
-          <p class="phase-desc">El universo se expandió exponencialmente, multiplicando su tamaño en un factor de al menos 10²⁶ en menos de un segundo. Esto explica la homogeneidad del universo observable.</p>
-        </div>
-      </div>
-
-      <div class="phase-card">
-        <div class="phase-time">t = 1 – 3 min</div>
-        <div>
-          <div class="phase-name">Nucleosíntesis primordial</div>
-          <p class="phase-desc">Los protones y neutrones se fusionaron para formar los primeros núcleos: hidrógeno, helio y pequeñas trazas de litio. El 75% del universo quedó como hidrógeno.</p>
-        </div>
-      </div>
-
-      <div class="phase-card">
-        <div class="phase-time">t = 380,000 años</div>
-        <div>
-          <div class="phase-name">Recombinación y transparencia</div>
-          <p class="phase-desc">La temperatura bajó lo suficiente para que los electrones se unieran a los núcleos. El universo se volvió transparente a la luz — ese "eco" es hoy la Radiación Cósmica de Fondo.</p>
-        </div>
-      </div>
-
-      <div class="phase-card">
-        <div class="phase-time">t = 200 – 400 M años</div>
-        <div>
-          <div class="phase-name">Primeras estrellas y galaxias</div>
-          <p class="phase-desc">La gravedad condensó el gas en las primeras estrellas masivas. En su interior se forjaron los elementos pesados (carbono, nitrógeno, oxígeno) esenciales para la vida.</p>
-        </div>
-      </div>
-
-      <h2>Relación con el origen de la vida</h2>
-      <p>
-        El Big Bang no creó directamente la vida, pero estableció las condiciones para ella.
-        Las estrellas de primera generación produjeron mediante fusión nuclear los átomos de
-        <strong>carbono, hidrógeno, oxígeno, nitrógeno, fósforo y azufre</strong> — los seis
-        elementos que componen el 98% de la materia viva.
-      </p>
-      <p>
-        Cuando esas estrellas murieron en explosiones de supernova, dispersaron esos elementos
-        por el cosmos. Nuestro Sol, la Tierra y nosotros mismos somos literalmente
-        <strong>polvo de estrellas</strong>.
-      </p>
-
-      <div class="callout dna">
-        <div class="callout-label">🧬 Conexión con la vida</div>
+        <h2 id="que-es">¿Qué es el Big Bang?</h2>
         <p>
-          Cada átomo de carbono en tu cuerpo fue forjado en el núcleo de una estrella
-          que murió antes de que el Sol naciera. El Big Bang fue el primer paso en
-          una cadena de 13,800 millones de años que terminó en ti.
+          La Teoría del Big Bang es el modelo cosmológico estándar que explica el origen
+          y evolución del universo. No describe una explosión en el espacio, sino la
+          <strong>expansión del propio espacio-tiempo</strong> desde un estado de densidad y
+          temperatura extremadamente altas.
         </p>
-      </div>
+        <p>
+          La evidencia más sólida en su favor incluye la expansión del universo (Ley de Hubble),
+          la radiación cósmica de fondo de microondas (CMB) y la abundancia observada de
+          hidrógeno y helio en el cosmos.
+        </p>
 
-      <h2>Evidencias del Big Bang</h2>
-      <ul>
-        <li><strong>Corrimiento al rojo galáctico:</strong> Las galaxias se alejan de nosotros. Cuanto más lejos, más rápido lo hacen (Ley de Hubble, 1929).</li>
-        <li><strong>Radiación cósmica de fondo (CMB):</strong> Descubierta accidentalmente en 1965 por Penzias y Wilson; corresponde exactamente a la radiación predicha por el modelo.</li>
-        <li><strong>Abundancia de elementos ligeros:</strong> La proporción de hidrógeno/helio observada en el universo coincide con las predicciones de la nucleosíntesis primordial.</li>
-        <li><strong>Estructura a gran escala:</strong> La distribución de galaxias y cúmulos es consistente con fluctuaciones cuánticas amplificadas por la inflación.</li>
-      </ul>
-
-      <h2>Línea del tiempo del universo</h2>
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="t-date">t = 0</div>
-          <div class="t-title">Singularidad inicial</div>
-          <p>Todo el universo en un punto de densidad infinita. Inicio del espacio, tiempo y energía.</p>
+        <div class="callout amber">
+          <div class="callout-label">💡 Dato clave</div>
+          <p>
+            El astrónomo Edwin Hubble descubrió en 1929 que las galaxias se alejan entre sí
+            a velocidades proporcionales a su distancia — la primera evidencia observacional
+            de un universo en expansión.
+          </p>
         </div>
-        <div class="timeline-item">
-          <div class="t-date">~9,200 millones de años</div>
-          <div class="t-title">Formación del Sistema Solar</div>
-          <p>Una nube de gas y polvo estelar colapsa. El Sol se enciende y los planetas se forman.</p>
+
+        <h2 id="fases">Fases del universo temprano</h2>
+        <p>
+          Desde el primer instante hasta la formación de los primeros átomos, el universo
+          atravesó etapas de enfriamiento progresivo que dieron lugar a la materia y,
+          eventualmente, a los elementos necesarios para la vida.
+        </p>
+
+        <div class="phase-card">
+          <div class="phase-time">t = 10⁻⁴³ s<br>T ≈ 10³² K</div>
+          <div>
+            <div class="phase-name">Era de Planck</div>
+            <p class="phase-desc">Las cuatro fuerzas fundamentales estaban unificadas. Las leyes de la física como las
+              conocemos no aplicaban. Es el límite de nuestro conocimiento teórico.</p>
+          </div>
         </div>
-        <div class="timeline-item">
-          <div class="t-date">~10,000 millones de años</div>
-          <div class="t-title">Primeras moléculas orgánicas en la Tierra</div>
-          <p>La Tierra primitiva acumula agua y carbono. Comienzan las reacciones químicas prebióticas.</p>
+
+        <div class="phase-card">
+          <div class="phase-time">t = 10⁻³⁶ s</div>
+          <div>
+            <div class="phase-name">Inflación cósmica</div>
+            <p class="phase-desc">El universo se expandió exponencialmente, multiplicando su tamaño en un factor de al
+              menos 10²⁶ en menos de un segundo. Esto explica la homogeneidad del universo observable.</p>
+          </div>
         </div>
-        <div class="timeline-item">
-          <div class="t-date">~10,200 millones de años</div>
-          <div class="t-title">Primeras células vivas</div>
-          <p>Evidencia en rocas sedimentarias de Australia apunta a vida microbiana hace ~3,500 Ma.</p>
+
+        <div class="phase-card">
+          <div class="phase-time">t = 1 – 3 min</div>
+          <div>
+            <div class="phase-name">Nucleosíntesis primordial</div>
+            <p class="phase-desc">Los protones y neutrones se fusionaron para formar los primeros núcleos: hidrógeno,
+              helio y pequeñas trazas de litio. El 75% del universo quedó como hidrógeno.</p>
+          </div>
         </div>
-        <div class="timeline-item">
-          <div class="t-date">Hoy · 13,800 Ma</div>
-          <div class="t-title">Tú, leyendo esto</div>
-          <p>El universo que comenzó de una singularidad produjo seres capaces de contemplar su propio origen.</p>
+
+        <div class="phase-card">
+          <div class="phase-time">t = 380,000 años</div>
+          <div>
+            <div class="phase-name">Recombinación y transparencia</div>
+            <p class="phase-desc">La temperatura bajó lo suficiente para que los electrones se unieran a los núcleos. El
+              universo se volvió transparente a la luz — ese "eco" es hoy la Radiación Cósmica de Fondo.</p>
+          </div>
         </div>
-      </div>
 
-    </article>
-
-    <aside class="article-sidebar">
-      <div class="sidebar-card">
-        <h4>📑 En esta página</h4>
-        <nav class="sidebar-toc">
-          <a href="#">¿Qué es el Big Bang?</a>
-          <a href="#">Fases del universo</a>
-          <a href="#">Relación con la vida</a>
-          <a href="#">Evidencias</a>
-          <a href="#">Línea del tiempo</a>
-        </nav>
-      </div>
-
-      <div class="sidebar-card">
-        <h4>🗂️ Otros temas</h4>
-        <nav class="sidebar-nav-links">
-          <a href="oparin.html"><span class="nav-dot" style="background:var(--dna)"></span>Caldo de Oparin</a>
-          <a href="miller.html"><span class="nav-dot" style="background:var(--cosmic)"></span>Miller & Urey</a>
-          <a href="creacionismo.html"><span class="nav-dot" style="background:#aa44ff"></span>Creacionismo</a>
-          <a href="matematicas.html"><span class="nav-dot" style="background:var(--amber)"></span>Matemáticas & ADN</a>
-        </nav>
-      </div>
-
-      <div class="sidebar-card">
-        <h4>📌 Cifra destacada</h4>
-        <div style="text-align:center;padding:1rem 0;">
-          <div style="font-family:var(--font-display);font-size:2.5rem;font-weight:700;color:var(--amber);">13.8</div>
-          <div style="font-size:0.8rem;color:var(--text-dim);">mil millones de años de edad del universo</div>
+        <div class="phase-card">
+          <div class="phase-time">t = 200 – 400 M años</div>
+          <div>
+            <div class="phase-name">Primeras estrellas y galaxias</div>
+            <p class="phase-desc">La gravedad condensó el gas en las primeras estrellas masivas. En su interior se
+              forjaron los elementos pesados (carbono, nitrógeno, oxígeno) esenciales para la vida.</p>
+          </div>
         </div>
-      </div>
-    </aside>
-  </div>
 
-</main>
+        <h2 id="vida">Relación con el origen de la vida</h2>
+        <p>
+          El Big Bang no creó directamente la vida, pero estableció las condiciones para ella.
+          Las estrellas de primera generación produjeron mediante fusión nuclear los átomos de
+          <strong>carbono, hidrógeno, oxígeno, nitrógeno, fósforo y azufre</strong> — los seis
+          elementos que componen el 98% de la materia viva.
+        </p>
+        <p>
+          Cuando esas estrellas murieron en explosiones de supernova, dispersaron esos elementos
+          por el cosmos. Nuestro Sol, la Tierra y nosotros mismos somos literalmente
+          <strong>polvo de estrellas</strong>.
+        </p>
 
-<footer class="site-footer">
-  <div class="footer-inner">
-    <div class="footer-brand">🌌 Origen de la Vida</div>
-    <div class="footer-links">
-      <a href="index.html">Inicio</a>
-      <a href="oparin.html">Oparin</a>
-      <a href="miller.html">Miller & Urey</a>
-      <a href="creacionismo.html">Creacionismo</a>
-      <a href="matematicas.html">Matemáticas & ADN</a>
+        <div class="callout dna">
+          <div class="callout-label">🧬 Conexión con la vida</div>
+          <p>
+            Cada átomo de carbono en tu cuerpo fue forjado en el núcleo de una estrella
+            que murió antes de que el Sol naciera. El Big Bang fue el primer paso en
+            una cadena de 13,800 millones de años que terminó en ti.
+          </p>
+        </div>
+
+        <h2 id="evidencias">Evidencias del Big Bang</h2>
+        <ul>
+          <li><strong>Corrimiento al rojo galáctico:</strong> Las galaxias se alejan de nosotros. Cuanto más lejos, más
+            rápido lo hacen (Ley de Hubble, 1929).</li>
+          <li><strong>Radiación cósmica de fondo (CMB):</strong> Descubierta accidentalmente en 1965 por Penzias y
+            Wilson; corresponde exactamente a la radiación predicha por el modelo.</li>
+          <li><strong>Abundancia de elementos ligeros:</strong> La proporción de hidrógeno/helio observada en el
+            universo coincide con las predicciones de la nucleosíntesis primordial.</li>
+          <li><strong>Estructura a gran escala:</strong> La distribución de galaxias y cúmulos es consistente con
+            fluctuaciones cuánticas amplificadas por la inflación.</li>
+        </ul>
+
+        <h2 id="timeline">Línea del tiempo del universo</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="t-date">t = 0</div>
+            <div class="t-title">Singularidad inicial</div>
+            <p>Todo el universo en un punto de densidad infinita. Inicio del espacio, tiempo y energía.</p>
+          </div>
+          <div class="timeline-item">
+            <div class="t-date">~9,200 millones de años</div>
+            <div class="t-title">Formación del Sistema Solar</div>
+            <p>Una nube de gas y polvo estelar colapsa. El Sol se enciende y los planetas se forman.</p>
+          </div>
+          <div class="timeline-item">
+            <div class="t-date">~10,000 millones de años</div>
+            <div class="t-title">Primeras moléculas orgánicas en la Tierra</div>
+            <p>La Tierra primitiva acumula agua y carbono. Comienzan las reacciones químicas prebióticas.</p>
+          </div>
+          <div class="timeline-item">
+            <div class="t-date">~10,200 millones de años</div>
+            <div class="t-title">Primeras células vivas</div>
+            <p>Evidencia en rocas sedimentarias de Australia apunta a vida microbiana hace ~3,500 Ma.</p>
+          </div>
+          <div class="timeline-item">
+            <div class="t-date">Hoy · 13,800 Ma</div>
+            <div class="t-title">Tú, leyendo esto</div>
+            <p>El universo que comenzó de una singularidad produjo seres capaces de contemplar su propio origen.</p>
+          </div>
+        </div>
+
+      </article>
+
+      <aside class="article-sidebar">
+        <div class="sidebar-card">
+          <h4>📑 En esta página</h4>
+          <nav class="sidebar-toc">
+            <a href="#que-es">¿Qué es el Big Bang?</a>
+            <a href="#fases">Fases del universo</a>
+            <a href="#vida">Relación con la vida</a>
+            <a href="#evidencias">Evidencias</a>
+            <a href="#timeline">Línea del tiempo</a>
+          </nav>
+        </div>
+
+        <div class="sidebar-card">
+          <h4>🗂️ Otros temas</h4>
+          <nav class="sidebar-nav-links">
+            <a href="oparin.html"><span class="nav-dot" style="background:var(--dna)"></span>Caldo de Oparin</a>
+            <a href="miller.html"><span class="nav-dot" style="background:var(--cosmic)"></span>Miller & Urey</a>
+            <a href="creacionismo.html"><span class="nav-dot" style="background:#aa44ff"></span>Creacionismo</a>
+            <a href="matematicas.html"><span class="nav-dot" style="background:var(--amber)"></span>Matemáticas &
+              ADN</a>
+          </nav>
+        </div>
+
+        <div class="sidebar-card">
+          <h4>📌 Cifra destacada</h4>
+          <div style="text-align:center;padding:1rem 0;">
+            <div style="font-family:var(--font-display);font-size:2.5rem;font-weight:700;color:var(--amber);">13.8</div>
+            <div style="font-size:0.8rem;color:var(--text-dim);">mil millones de años de edad del universo</div>
+          </div>
+        </div>
+      </aside>
     </div>
-    <p class="footer-note">Proyecto educativo · Biología y Cosmología · 2025</p>
-  </div>
-</footer>
 
-<script src="js/nav.js"></script>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">🌌 Origen de la Vida</div>
+      <div class="footer-links">
+        <a href="index.html">Inicio</a>
+        <a href="oparin.html">Oparin</a>
+        <a href="miller.html">Miller & Urey</a>
+        <a href="creacionismo.html">Creacionismo</a>
+        <a href="matematicas.html">Matemáticas & ADN</a>
+      </div>
+      <p class="footer-note">Proyecto educativo · Biología y Cosmología · 2025</p>
+    </div>
+  </footer>
+
+  <script src="js/nav.js"></script>
 </body>
+
 </html>

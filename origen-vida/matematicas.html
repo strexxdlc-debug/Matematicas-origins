@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -13,10 +14,12 @@
       position: relative;
       overflow: hidden;
     }
+
     .content-hero::before {
       content: '🧬';
       position: absolute;
-      right: 8%; top: 50%;
+      right: 8%;
+      top: 50%;
       transform: translateY(-50%);
       font-size: clamp(6rem, 15vw, 14rem);
       opacity: 0.12;
@@ -24,6 +27,7 @@
       filter: blur(2px);
       animation: float 6s ease-in-out infinite;
     }
+
     .content-hero h1 em {
       background: linear-gradient(90deg, var(--amber), #ffdd00, var(--dna));
       -webkit-background-clip: text;
@@ -44,10 +48,21 @@
       margin: 1.5rem 0;
     }
 
-    .base-A { color: #ff4444; }
-    .base-T { color: #ffaa00; }
-    .base-G { color: #00dd88; }
-    .base-C { color: #4488ff; }
+    .base-A {
+      color: #ff4444;
+    }
+
+    .base-T {
+      color: #ffaa00;
+    }
+
+    .base-G {
+      color: #00dd88;
+    }
+
+    .base-C {
+      color: #4488ff;
+    }
 
     /* Math area cards */
     .math-area {
@@ -63,11 +78,14 @@
     }
 
     .math-area .ma-icon {
-      width: 52px; height: 52px;
+      width: 52px;
+      height: 52px;
       border-radius: 10px;
-      background: rgba(255,170,0,0.08);
-      border: 1px solid rgba(255,170,0,0.2);
-      display: flex; align-items: center; justify-content: center;
+      background: rgba(255, 170, 0, 0.08);
+      border: 1px solid rgba(255, 170, 0, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
       font-size: 1.5rem;
     }
 
@@ -140,294 +158,340 @@
       color: var(--text-dim);
     }
 
-    .code-box .cb-highlight { color: var(--dna); }
-    .code-box .cb-accent { color: var(--amber); }
+    .code-box .cb-highlight {
+      color: var(--dna);
+    }
+
+    .code-box .cb-accent {
+      color: var(--amber);
+    }
 
     @media (max-width: 600px) {
-      .math-area { grid-template-columns: 1fr; }
-      .math-area .ma-icon { display: none; }
+      .math-area {
+        grid-template-columns: 1fr;
+      }
+
+      .math-area .ma-icon {
+        display: none;
+      }
     }
   </style>
 </head>
+
 <body>
-<main class="page-main">
+  <main class="page-main">
 
-  <header class="content-hero">
-    <div style="max-width:1200px;margin:0 auto;padding:0 2rem 4rem;">
-      <div class="page-eyebrow">
-        <span>📐</span> Matemáticas · Bioinformática · Genómica
-      </div>
-      <h1>Matemáticas en el <em>Genoma Humano</em></h1>
-      <p class="lead">
-        El genoma humano es el texto más largo jamás descifrado: 3,200 millones de
-        "letras" químicas. Descifrar ese código fue imposible sin álgebra lineal,
-        probabilidad, teoría de la información y algoritmos computacionales.
-      </p>
-    </div>
-  </header>
-
-  <div class="article-body">
-    <article class="article-content">
-
-      <div class="stats-row">
-        <div class="stat-card">
-          <div class="stat-num">3.2B</div>
-          <div class="stat-label">Pares de bases en el genoma</div>
+    <header class="content-hero">
+      <div style="max-width:1200px;margin:0 auto;padding:0 2rem 4rem;">
+        <div class="page-eyebrow">
+          <span>📐</span> Matemáticas · Bioinformática · Genómica
         </div>
-        <div class="stat-card">
-          <div class="stat-num">20,000</div>
-          <div class="stat-label">Genes proteínas-codificantes</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-num">99.9%</div>
-          <div class="stat-label">Identidad entre humanos</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-num">13</div>
-          <div class="stat-label">Años del Proyecto Genoma</div>
-        </div>
-      </div>
-
-      <h2>El genoma como problema matemático</h2>
-      <p>
-        El ADN es, en esencia, un sistema de información digital: una secuencia de cuatro
-        símbolos (<strong>A, T, G, C</strong>) que codifican instrucciones para construir
-        y operar cada célula del cuerpo humano. Esta naturaleza discreta y simbólica lo
-        convirtió en un problema matemático desde el primer momento.
-      </p>
-      <p>
-        La pregunta "¿cuál es el genoma humano?" se tradujo en: <em>¿cómo leer, ensamblar,
-        comparar y analizar 3,200 millones de caracteres con la menor cantidad de errores posibles?</em>
-        La respuesta requirió de las matemáticas más sofisticadas disponibles.
-      </p>
-
-      <div class="dna-sequence">
-        <span class="base-A">A</span><span class="base-T">T</span><span class="base-G">G</span><span class="base-C">C</span><span class="base-A">A</span><span class="base-T">T</span><span class="base-G">G</span><span class="base-A">A</span><span class="base-C">C</span><span class="base-T">T</span><span class="base-G">G</span><span class="base-C">C</span><span class="base-A">A</span><span class="base-T">T</span><span class="base-G">G</span><span class="base-C">C</span><span class="base-T">T</span><span class="base-A">A</span><span class="base-G">G</span><span class="base-C">C</span><span class="base-T">T</span><span class="base-A">A</span><span class="base-G">G</span><span class="base-C">C</span><span class="base-T">T</span><span class="base-G">G</span><span class="base-A">A</span><span class="base-C">C</span><span class="base-T">T</span><span class="base-G">G</span><span class="base-C">C</span><span class="base-A">A</span><span class="base-T">T</span><span class="base-G">G</span><span class="base-C">C</span><span class="base-A">A</span><span class="base-T">T</span><span class="base-G">G</span><span class="base-A">A</span><span class="base-C">C</span><span class="base-T">T</span><span class="base-G">G</span><span class="base-C">C</span><span class="base-A">A</span><span class="base-T">T</span><span class="base-G">G</span><span class="base-C">C</span><span class="base-T">T</span><span class="base-A">A</span><span class="base-G">G</span><span class="base-C">C</span>...
-        <div style="font-size:0.68rem;color:var(--text-faint);margin-top:0.5rem;font-family:var(--font-mono);letter-spacing:0.1em;">
-          FRAGMENTO ILUSTRATIVO · A=Adenina · T=Timina · G=Guanina · C=Citosina
-        </div>
-      </div>
-
-      <h2>Las matemáticas que hicieron posible el Proyecto Genoma</h2>
-
-      <div class="math-area">
-        <div class="ma-icon">📊</div>
-        <div>
-          <div class="ma-field">Estadística y Probabilidad</div>
-          <div class="ma-title">Detección de errores de secuenciación</div>
-          <p>
-            Las máquinas de secuenciación cometen errores: en promedio, 1 error por cada
-            1,000 bases leídas. Los modelos probabilísticos de Bayes y los modelos ocultos
-            de Markov (HMM) permiten calcular la confianza de cada base leída y corregir
-            errores estadísticamente. Sin probabilidad, el genoma estaría lleno de
-            "ruido" imposible de interpretar.
-          </p>
-        </div>
-      </div>
-
-      <div class="math-area">
-        <div class="ma-icon">🧩</div>
-        <div>
-          <div class="ma-field">Algoritmos de ensamblaje</div>
-          <div class="ma-title">El problema del puzzle de 3 mil millones de piezas</div>
-          <p>
-            La secuenciación no lee el genoma completo de una vez: produce millones de
-            fragmentos cortos (reads) de ~150 bases cada uno. El problema de ensamblaje
-            —reconstruir el genoma completo a partir de esos fragmentos— es equivalente
-            a resolver un puzzle masivo con piezas que se solapan. Los algoritmos de
-            grafos de De Bruijn, desarrollados en teoría matemática de grafos, son la
-            solución estándar.
-          </p>
-        </div>
-      </div>
-
-      <div class="eq-block">
-        k-mer: ATGCATG → substrings de longitud k → Grafo de De Bruijn → Genoma ensamblado
-        <span class="eq-label">Principio del ensamblaje genómico basado en grafos</span>
-      </div>
-
-      <div class="math-area">
-        <div class="ma-icon">📐</div>
-        <div>
-          <div class="ma-field">Álgebra Lineal</div>
-          <div class="ma-title">Análisis de expresión génica</div>
-          <p>
-            Los microarreglos de ADN y el RNA-seq producen matrices enormes de datos:
-            miles de genes × miles de muestras. La descomposición en valores singulares
-            (SVD) y el análisis de componentes principales (PCA) —herramientas de álgebra
-            lineal— reducen esa complejidad a patrones comprensibles, permitiendo identificar
-            qué genes se activan en el cáncer, qué genes diferencian tejidos, y cómo
-            responde el organismo a fármacos.
-          </p>
-        </div>
-      </div>
-
-      <div class="math-area">
-        <div class="ma-icon">🔤</div>
-        <div>
-          <div class="ma-field">Teoría de la Información</div>
-          <div class="ma-title">El ADN como código</div>
-          <p>
-            Claude Shannon demostró que cualquier sistema de información puede medirse en
-            bits. El ADN usa 4 símbolos, lo que equivale a 2 bits por base. El genoma
-            humano completo almacena aproximadamente <strong>1.5 gigabytes</strong> de
-            información. La teoría de la información también cuantifica cuánta información
-            "real" contiene el genoma vs. secuencias repetitivas o no codificantes.
-          </p>
-        </div>
-      </div>
-
-      <div class="math-area">
-        <div class="ma-icon">🔍</div>
-        <div>
-          <div class="ma-field">Búsqueda de patrones</div>
-          <div class="ma-title">Alineamiento de secuencias: BLAST y Smith-Waterman</div>
-          <p>
-            Encontrar un gen humano en una base de datos de miles de millones de bases
-            es un problema de búsqueda de cadenas. El algoritmo Smith-Waterman (1981)
-            basado en programación dinámica, y su versión rápida BLAST, permiten comparar
-            secuencias de ADN de diferentes organismos para encontrar genes homólogos,
-            regiones conservadas y posibles funciones.
-          </p>
-        </div>
-      </div>
-
-      <div class="math-area">
-        <div class="ma-icon">🤖</div>
-        <div>
-          <div class="ma-field">Machine Learning</div>
-          <div class="ma-title">Predicción de genes y estructura de proteínas</div>
-          <p>
-            Los algoritmos de aprendizaje automático —especialmente las redes neuronales
-            profundas— han revolucionado la bioinformática. AlphaFold (2020) de DeepMind
-            resolvió el problema del plegamiento de proteínas: predecir la estructura 3D
-            de una proteína a partir de su secuencia de aminoácidos. Un problema abierto
-            por 50 años, resuelto con matemáticas y redes neuronales.
-          </p>
-        </div>
-      </div>
-
-      <h2>El Proyecto Genoma Humano</h2>
-      <p>
-        El Proyecto Genoma Humano (HGP) fue uno de los mayores esfuerzos científicos
-        colaborativos de la historia, comparable al Proyecto Manhattan o al Programa Apolo.
-      </p>
-
-      <div class="phase-strip">
-        <div class="phase-item">
-          <div class="pi-year">1984</div>
-          <div class="pi-event">Primera propuesta en conferencia de científicos</div>
-        </div>
-        <div class="phase-item">
-          <div class="pi-year">1990</div>
-          <div class="pi-event">Inicio oficial del HGP. 15 países, 18 centros</div>
-        </div>
-        <div class="phase-item">
-          <div class="pi-year">1998</div>
-          <div class="pi-event">Celera Genomics compite con secuenciación privada</div>
-        </div>
-        <div class="phase-item">
-          <div class="pi-year">2000</div>
-          <div class="pi-event">Borrador inicial: ~90% del genoma publicado</div>
-        </div>
-        <div class="phase-item">
-          <div class="pi-year">2003</div>
-          <div class="pi-event">Secuencia completa publicada. 50° aniversario del ADN</div>
-        </div>
-        <div class="phase-item">
-          <div class="pi-year">2022</div>
-          <div class="pi-event">Genoma T2T: primera secuencia verdaderamente completa</div>
-        </div>
-      </div>
-
-      <h2>El código genético como sistema matemático</h2>
-      <p>
-        El código genético es inherentemente matemático: 4 bases, leídas de 3 en 3
-        (codones), generan 4³ = <strong>64 combinaciones posibles</strong> para codificar
-        solo 20 aminoácidos. Esta redundancia —varios codones para el mismo aminoácido—
-        es una forma de corrección de errores, como los códigos de Hamming en informática.
-      </p>
-
-      <div class="code-box">
-        <span class="cb-accent">4 bases</span> × <span class="cb-accent">4 bases</span> × <span class="cb-accent">4 bases</span> = <span class="cb-highlight">64 codones posibles</span><br>
-        <span class="cb-highlight">64 codones</span> → <span class="cb-accent">20 aminoácidos</span> + 3 señales de STOP<br>
-        <br>
-        Ejemplo: <span class="cb-highlight">AUG</span> → Metionina (inicio) · <span class="cb-highlight">UAA/UAG/UGA</span> → STOP<br>
-        <span class="cb-accent">GCU · GCC · GCA · GCG</span> → todos codifican Alanina (redundancia)
-      </div>
-
-      <h2>Aplicaciones actuales</h2>
-      <ul>
-        <li><strong>Medicina de precisión:</strong> Identificar variantes genéticas que predisponen a enfermedades y personalizar tratamientos.</li>
-        <li><strong>Oncología genómica:</strong> Secuenciar el ADN tumoral para encontrar mutaciones "driver" y diseñar terapias dirigidas.</li>
-        <li><strong>Farmacogenómica:</strong> Predecir cómo metabolizará un paciente un fármaco según sus genes.</li>
-        <li><strong>Genómica forense:</strong> Identificación de personas a partir de pequeñas muestras de ADN.</li>
-        <li><strong>Ancestría y evolución:</strong> Comparar genomas humanos y de otras especies para entender la filogenia y las migraciones prehistóricas.</li>
-        <li><strong>CRISPR-Cas9:</strong> Edición génica de precisión guiada por guías de ARN — otra aplicación de la teoría de cadenas y patrones.</li>
-      </ul>
-
-      <div class="callout dna">
-        <div class="callout-label">🔮 El futuro: IA y genómica</div>
-        <p>
-          Los modelos de lenguaje grande (LLMs) entrenados en secuencias genómicas —llamados
-          "modelos fundacionales del genoma"— pueden predecir el efecto de mutaciones,
-          identificar elementos reguladores y diseñar proteínas con funciones específicas.
-          La biología se convierte en un campo cada vez más matemático e informático.
+        <h1>Matemáticas en el <em>Genoma Humano</em></h1>
+        <p class="lead">
+          El genoma humano es el texto más largo jamás descifrado: 3,200 millones de
+          "letras" químicas. Descifrar ese código fue imposible sin álgebra lineal,
+          probabilidad, teoría de la información y algoritmos computacionales.
         </p>
       </div>
+    </header>
 
-    </article>
+    <div class="article-body">
+      <article class="article-content">
 
-    <aside class="article-sidebar">
-      <div class="sidebar-card">
-        <h4>📑 En esta página</h4>
-        <nav class="sidebar-toc">
-          <a href="#">El genoma como problema</a>
-          <a href="#">Las matemáticas clave</a>
-          <a href="#">Proyecto Genoma</a>
-          <a href="#">El código genético</a>
-          <a href="#">Aplicaciones</a>
-        </nav>
-      </div>
-      <div class="sidebar-card">
-        <h4>🔢 Áreas matemáticas</h4>
-        <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:0.5rem;">
-          <span style="font-size:0.75rem;padding:0.25rem 0.6rem;background:rgba(255,170,0,0.1);border:1px solid rgba(255,170,0,0.2);border-radius:4px;color:var(--amber);">Estadística</span>
-          <span style="font-size:0.75rem;padding:0.25rem 0.6rem;background:rgba(255,170,0,0.1);border:1px solid rgba(255,170,0,0.2);border-radius:4px;color:var(--amber);">Probabilidad</span>
-          <span style="font-size:0.75rem;padding:0.25rem 0.6rem;background:rgba(255,170,0,0.1);border:1px solid rgba(255,170,0,0.2);border-radius:4px;color:var(--amber);">Teoría de Grafos</span>
-          <span style="font-size:0.75rem;padding:0.25rem 0.6rem;background:rgba(255,170,0,0.1);border:1px solid rgba(255,170,0,0.2);border-radius:4px;color:var(--amber);">Álgebra Lineal</span>
-          <span style="font-size:0.75rem;padding:0.25rem 0.6rem;background:rgba(255,170,0,0.1);border:1px solid rgba(255,170,0,0.2);border-radius:4px;color:var(--amber);">Programación dinámica</span>
-          <span style="font-size:0.75rem;padding:0.25rem 0.6rem;background:rgba(255,170,0,0.1);border:1px solid rgba(255,170,0,0.2);border-radius:4px;color:var(--amber);">Machine Learning</span>
+        <div class="stats-row">
+          <div class="stat-card">
+            <div class="stat-num">3.2B</div>
+            <div class="stat-label">Pares de bases en el genoma</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">20,000</div>
+            <div class="stat-label">Genes proteínas-codificantes</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">99.9%</div>
+            <div class="stat-label">Identidad entre humanos</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">13</div>
+            <div class="stat-label">Años del Proyecto Genoma</div>
+          </div>
         </div>
-      </div>
-      <div class="sidebar-card">
-        <h4>🗂️ Otros temas</h4>
-        <nav class="sidebar-nav-links">
-          <a href="bigbang.html"><span class="nav-dot" style="background:var(--amber)"></span>Big Bang</a>
-          <a href="oparin.html"><span class="nav-dot" style="background:var(--dna)"></span>Caldo de Oparin</a>
-          <a href="miller.html"><span class="nav-dot" style="background:var(--cosmic)"></span>Miller & Urey</a>
-          <a href="creacionismo.html"><span class="nav-dot" style="background:#aa44ff"></span>Creacionismo</a>
-        </nav>
-      </div>
-    </aside>
-  </div>
 
-</main>
+        <h2 id="genoma-problema">El genoma como problema matemático</h2>
+        <p>
+          El ADN es, en esencia, un sistema de información digital: una secuencia de cuatro
+          símbolos (<strong>A, T, G, C</strong>) que codifican instrucciones para construir
+          y operar cada célula del cuerpo humano. Esta naturaleza discreta y simbólica lo
+          convirtió en un problema matemático desde el primer momento.
+        </p>
+        <p>
+          La pregunta "¿cuál es el genoma humano?" se tradujo en: <em>¿cómo leer, ensamblar,
+            comparar y analizar 3,200 millones de caracteres con la menor cantidad de errores posibles?</em>
+          La respuesta requirió de las matemáticas más sofisticadas disponibles.
+        </p>
 
-<footer class="site-footer">
-  <div class="footer-inner">
-    <div class="footer-brand">🌌 Origen de la Vida</div>
-    <div class="footer-links">
-      <a href="index.html">Inicio</a>
-      <a href="bigbang.html">Big Bang</a>
-      <a href="oparin.html">Oparin</a>
-      <a href="miller.html">Miller & Urey</a>
-      <a href="creacionismo.html">Creacionismo</a>
+        <div class="dna-sequence">
+          <span class="base-A">A</span><span class="base-T">T</span><span class="base-G">G</span><span
+            class="base-C">C</span><span class="base-A">A</span><span class="base-T">T</span><span
+            class="base-G">G</span><span class="base-A">A</span><span class="base-C">C</span><span
+            class="base-T">T</span><span class="base-G">G</span><span class="base-C">C</span><span
+            class="base-A">A</span><span class="base-T">T</span><span class="base-G">G</span><span
+            class="base-C">C</span><span class="base-T">T</span><span class="base-A">A</span><span
+            class="base-G">G</span><span class="base-C">C</span><span class="base-T">T</span><span
+            class="base-A">A</span><span class="base-G">G</span><span class="base-C">C</span><span
+            class="base-T">T</span><span class="base-G">G</span><span class="base-A">A</span><span
+            class="base-C">C</span><span class="base-T">T</span><span class="base-G">G</span><span
+            class="base-C">C</span><span class="base-A">A</span><span class="base-T">T</span><span
+            class="base-G">G</span><span class="base-C">C</span><span class="base-A">A</span><span
+            class="base-T">T</span><span class="base-G">G</span><span class="base-A">A</span><span
+            class="base-C">C</span><span class="base-T">T</span><span class="base-G">G</span><span
+            class="base-C">C</span><span class="base-A">A</span><span class="base-T">T</span><span
+            class="base-G">G</span><span class="base-C">C</span><span class="base-T">T</span><span
+            class="base-A">A</span><span class="base-G">G</span><span class="base-C">C</span>...
+          <div
+            style="font-size:0.68rem;color:var(--text-faint);margin-top:0.5rem;font-family:var(--font-mono);letter-spacing:0.1em;">
+            FRAGMENTO ILUSTRATIVO · A=Adenina · T=Timina · G=Guanina · C=Citosina
+          </div>
+        </div>
+
+        <h2 id="matematicas-genoma">Las matemáticas que hicieron posible el Proyecto Genoma</h2>
+
+        <div class="math-area">
+          <div class="ma-icon">📊</div>
+          <div>
+            <div class="ma-field">Estadística y Probabilidad</div>
+            <div class="ma-title">Detección de errores de secuenciación</div>
+            <p>
+              Las máquinas de secuenciación cometen errores: en promedio, 1 error por cada
+              1,000 bases leídas. Los modelos probabilísticos de Bayes y los modelos ocultos
+              de Markov (HMM) permiten calcular la confianza de cada base leída y corregir
+              errores estadísticamente. Sin probabilidad, el genoma estaría lleno de
+              "ruido" imposible de interpretar.
+            </p>
+          </div>
+        </div>
+
+        <div class="math-area">
+          <div class="ma-icon">🧩</div>
+          <div>
+            <div class="ma-field">Algoritmos de ensamblaje</div>
+            <div class="ma-title">El problema del puzzle de 3 mil millones de piezas</div>
+            <p>
+              La secuenciación no lee el genoma completo de una vez: produce millones de
+              fragmentos cortos (reads) de ~150 bases cada uno. El problema de ensamblaje
+              —reconstruir el genoma completo a partir de esos fragmentos— es equivalente
+              a resolver un puzzle masivo con piezas que se solapan. Los algoritmos de
+              grafos de De Bruijn, desarrollados en teoría matemática de grafos, son la
+              solución estándar.
+            </p>
+          </div>
+        </div>
+
+        <div class="eq-block">
+          k-mer: ATGCATG → substrings de longitud k → Grafo de De Bruijn → Genoma ensamblado
+          <span class="eq-label">Principio del ensamblaje genómico basado en grafos</span>
+        </div>
+
+        <div class="math-area">
+          <div class="ma-icon">📐</div>
+          <div>
+            <div class="ma-field">Álgebra Lineal</div>
+            <div class="ma-title">Análisis de expresión génica</div>
+            <p>
+              Los microarreglos de ADN y el RNA-seq producen matrices enormes de datos:
+              miles de genes × miles de muestras. La descomposición en valores singulares
+              (SVD) y el análisis de componentes principales (PCA) —herramientas de álgebra
+              lineal— reducen esa complejidad a patrones comprensibles, permitiendo identificar
+              qué genes se activan en el cáncer, qué genes diferencian tejidos, y cómo
+              responde el organismo a fármacos.
+            </p>
+          </div>
+        </div>
+
+        <div class="math-area">
+          <div class="ma-icon">🔤</div>
+          <div>
+            <div class="ma-field">Teoría de la Información</div>
+            <div class="ma-title">El ADN como código</div>
+            <p>
+              Claude Shannon demostró que cualquier sistema de información puede medirse en
+              bits. El ADN usa 4 símbolos, lo que equivale a 2 bits por base. El genoma
+              humano completo almacena aproximadamente <strong>1.5 gigabytes</strong> de
+              información. La teoría de la información también cuantifica cuánta información
+              "real" contiene el genoma vs. secuencias repetitivas o no codificantes.
+            </p>
+          </div>
+        </div>
+
+        <div class="math-area">
+          <div class="ma-icon">🔍</div>
+          <div>
+            <div class="ma-field">Búsqueda de patrones</div>
+            <div class="ma-title">Alineamiento de secuencias: BLAST y Smith-Waterman</div>
+            <p>
+              Encontrar un gen humano en una base de datos de miles de millones de bases
+              es un problema de búsqueda de cadenas. El algoritmo Smith-Waterman (1981)
+              basado en programación dinámica, y su versión rápida BLAST, permiten comparar
+              secuencias de ADN de diferentes organismos para encontrar genes homólogos,
+              regiones conservadas y posibles funciones.
+            </p>
+          </div>
+        </div>
+
+        <div class="math-area">
+          <div class="ma-icon">🤖</div>
+          <div>
+            <div class="ma-field">Machine Learning</div>
+            <div class="ma-title">Predicción de genes y estructura de proteínas</div>
+            <p>
+              Los algoritmos de aprendizaje automático —especialmente las redes neuronales
+              profundas— han revolucionado la bioinformática. AlphaFold (2020) de DeepMind
+              resolvió el problema del plegamiento de proteínas: predecir la estructura 3D
+              de una proteína a partir de su secuencia de aminoácidos. Un problema abierto
+              por 50 años, resuelto con matemáticas y redes neuronales.
+            </p>
+          </div>
+        </div>
+
+        <h2 id="proyecto-genoma">El Proyecto Genoma Humano</h2>
+        <p>
+          El Proyecto Genoma Humano (HGP) fue uno de los mayores esfuerzos científicos
+          colaborativos de la historia, comparable al Proyecto Manhattan o al Programa Apolo.
+        </p>
+
+        <div class="phase-strip">
+          <div class="phase-item">
+            <div class="pi-year">1984</div>
+            <div class="pi-event">Primera propuesta en conferencia de científicos</div>
+          </div>
+          <div class="phase-item">
+            <div class="pi-year">1990</div>
+            <div class="pi-event">Inicio oficial del HGP. 15 países, 18 centros</div>
+          </div>
+          <div class="phase-item">
+            <div class="pi-year">1998</div>
+            <div class="pi-event">Celera Genomics compite con secuenciación privada</div>
+          </div>
+          <div class="phase-item">
+            <div class="pi-year">2000</div>
+            <div class="pi-event">Borrador inicial: ~90% del genoma publicado</div>
+          </div>
+          <div class="phase-item">
+            <div class="pi-year">2003</div>
+            <div class="pi-event">Secuencia completa publicada. 50° aniversario del ADN</div>
+          </div>
+          <div class="phase-item">
+            <div class="pi-year">2022</div>
+            <div class="pi-event">Genoma T2T: primera secuencia verdaderamente completa</div>
+          </div>
+        </div>
+
+        <h2 id="codigo-genetico">El código genético como sistema matemático</h2>
+        <p>
+          El código genético es inherentemente matemático: 4 bases, leídas de 3 en 3
+          (codones), generan 4³ = <strong>64 combinaciones posibles</strong> para codificar
+          solo 20 aminoácidos. Esta redundancia —varios codones para el mismo aminoácido—
+          es una forma de corrección de errores, como los códigos de Hamming en informática.
+        </p>
+
+        <div class="code-box">
+          <span class="cb-accent">4 bases</span> × <span class="cb-accent">4 bases</span> × <span class="cb-accent">4
+            bases</span> = <span class="cb-highlight">64 codones posibles</span><br>
+          <span class="cb-highlight">64 codones</span> → <span class="cb-accent">20 aminoácidos</span> + 3 señales de
+          STOP<br>
+          <br>
+          Ejemplo: <span class="cb-highlight">AUG</span> → Metionina (inicio) · <span
+            class="cb-highlight">UAA/UAG/UGA</span> → STOP<br>
+          <span class="cb-accent">GCU · GCC · GCA · GCG</span> → todos codifican Alanina (redundancia)
+        </div>
+
+        <h2 id="aplicaciones">Aplicaciones actuales</h2>
+        <ul>
+          <li><strong>Medicina de precisión:</strong> Identificar variantes genéticas que predisponen a enfermedades y
+            personalizar tratamientos.</li>
+          <li><strong>Oncología genómica:</strong> Secuenciar el ADN tumoral para encontrar mutaciones "driver" y
+            diseñar terapias dirigidas.</li>
+          <li><strong>Farmacogenómica:</strong> Predecir cómo metabolizará un paciente un fármaco según sus genes.</li>
+          <li><strong>Genómica forense:</strong> Identificación de personas a partir de pequeñas muestras de ADN.</li>
+          <li><strong>Ancestría y evolución:</strong> Comparar genomas humanos y de otras especies para entender la
+            filogenia y las migraciones prehistóricas.</li>
+          <li><strong>CRISPR-Cas9:</strong> Edición génica de precisión guiada por guías de ARN — otra aplicación de la
+            teoría de cadenas y patrones.</li>
+        </ul>
+
+        <div class="callout dna">
+          <div class="callout-label">🔮 El futuro: IA y genómica</div>
+          <p>
+            Los modelos de lenguaje grande (LLMs) entrenados en secuencias genómicas —llamados
+            "modelos fundacionales del genoma"— pueden predecir el efecto de mutaciones,
+            identificar elementos reguladores y diseñar proteínas con funciones específicas.
+            La biología se convierte en un campo cada vez más matemático e informático.
+          </p>
+        </div>
+
+      </article>
+
+      <aside class="article-sidebar">
+        <div class="sidebar-card">
+          <h4>📑 En esta página</h4>
+          <nav class="sidebar-toc">
+            <a href="#genoma-problema">El genoma como problema</a>
+            <a href="#matematicas-clave">Las matemáticas clave</a>
+            <a href="#proyecto-genoma">Proyecto Genoma</a>
+            <a href="#codigo-genetico">El código genético</a>
+            <a href="#aplicaciones">Aplicaciones</a>
+          </nav>
+        </div>
+        <div class="sidebar-card">
+          <h4>🔢 Áreas matemáticas</h4>
+          <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:0.5rem;">
+            <span
+              style="font-size:0.75rem;padding:0.25rem 0.6rem;background:rgba(255,170,0,0.1);border:1px solid rgba(255,170,0,0.2);border-radius:4px;color:var(--amber);">Estadística</span>
+            <span
+              style="font-size:0.75rem;padding:0.25rem 0.6rem;background:rgba(255,170,0,0.1);border:1px solid rgba(255,170,0,0.2);border-radius:4px;color:var(--amber);">Probabilidad</span>
+            <span
+              style="font-size:0.75rem;padding:0.25rem 0.6rem;background:rgba(255,170,0,0.1);border:1px solid rgba(255,170,0,0.2);border-radius:4px;color:var(--amber);">Teoría
+              de Grafos</span>
+            <span
+              style="font-size:0.75rem;padding:0.25rem 0.6rem;background:rgba(255,170,0,0.1);border:1px solid rgba(255,170,0,0.2);border-radius:4px;color:var(--amber);">Álgebra
+              Lineal</span>
+            <span
+              style="font-size:0.75rem;padding:0.25rem 0.6rem;background:rgba(255,170,0,0.1);border:1px solid rgba(255,170,0,0.2);border-radius:4px;color:var(--amber);">Programación
+              dinámica</span>
+            <span
+              style="font-size:0.75rem;padding:0.25rem 0.6rem;background:rgba(255,170,0,0.1);border:1px solid rgba(255,170,0,0.2);border-radius:4px;color:var(--amber);">Machine
+              Learning</span>
+          </div>
+        </div>
+        <div class="sidebar-card">
+          <h4>🗂️ Otros temas</h4>
+          <nav class="sidebar-nav-links">
+            <a href="bigbang.html"><span class="nav-dot" style="background:var(--amber)"></span>Big Bang</a>
+            <a href="oparin.html"><span class="nav-dot" style="background:var(--dna)"></span>Caldo de Oparin</a>
+            <a href="miller.html"><span class="nav-dot" style="background:var(--cosmic)"></span>Miller & Urey</a>
+            <a href="creacionismo.html"><span class="nav-dot" style="background:#aa44ff"></span>Creacionismo</a>
+          </nav>
+        </div>
+      </aside>
     </div>
-    <p class="footer-note">Proyecto educativo · Biología y Cosmología · 2025</p>
-  </div>
-</footer>
 
-<script src="js/nav.js"></script>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">🌌 Origen de la Vida</div>
+      <div class="footer-links">
+        <a href="index.html">Inicio</a>
+        <a href="bigbang.html">Big Bang</a>
+        <a href="oparin.html">Oparin</a>
+        <a href="miller.html">Miller & Urey</a>
+        <a href="creacionismo.html">Creacionismo</a>
+      </div>
+      <p class="footer-note">Proyecto educativo · Biología y Cosmología · 2025</p>
+    </div>
+  </footer>
+
+  <script src="js/nav.js"></script>
 </body>
+
 </html>
