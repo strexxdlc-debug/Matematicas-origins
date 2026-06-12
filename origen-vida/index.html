@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Origen de la Vida — Inicio</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <style>
+    .hero { min-height: 100vh; }
+
+    /* floating molecules deco */
+    .deco-blob {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      opacity: 0.12;
+      pointer-events: none;
+    }
+    .deco-blob.b1 {
+      width: 500px; height: 500px;
+      background: radial-gradient(var(--cosmic), transparent);
+      top: -100px; left: -100px;
+    }
+    .deco-blob.b2 {
+      width: 400px; height: 400px;
+      background: radial-gradient(var(--dna), transparent);
+      bottom: 50px; right: -80px;
+    }
+    .deco-blob.b3 {
+      width: 300px; height: 300px;
+      background: radial-gradient(var(--amber), transparent);
+      top: 50%; left: 60%;
+    }
+
+    .scroll-hint {
+      position: absolute;
+      bottom: 2.5rem;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--text-faint);
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      animation: float 2.5s ease-in-out infinite;
+    }
+
+    .scroll-hint .arrow {
+      font-size: 1.2rem;
+    }
+
+    /* intro section */
+    .intro-section {
+      padding: 7rem 2rem;
+      background: var(--deep);
+      border-top: 1px solid var(--edge);
+      border-bottom: 1px solid var(--edge);
+    }
+
+    .intro-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .intro-text h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 3.5vw, 3rem);
+      font-weight: 700;
+      line-height: 1.1;
+      margin-bottom: 1.25rem;
+      letter-spacing: -0.02em;
+    }
+
+    .intro-text p {
+      color: var(--text-dim);
+      font-size: 1.02rem;
+      line-height: 1.8;
+      margin-bottom: 1rem;
+    }
+
+    .intro-visual {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .dna-visual {
+      font-size: 8rem;
+      animation: float 4s ease-in-out infinite;
+      filter: drop-shadow(0 0 30px rgba(0,255,170,0.4));
+    }
+
+    .intro-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1.5rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.3rem 0.8rem;
+      background: var(--panel);
+      border: 1px solid var(--edge);
+      border-radius: 100px;
+      font-size: 0.8rem;
+      color: var(--text-dim);
+    }
+
+    /* quote */
+    .quote-section {
+      padding: 5rem 2rem;
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .big-quote {
+      font-family: var(--font-display);
+      font-size: clamp(1.4rem, 3vw, 2.2rem);
+      font-style: italic;
+      color: var(--text-dim);
+      line-height: 1.5;
+      margin-bottom: 1rem;
+    }
+
+    .quote-attr {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--plasma);
+      letter-spacing: 0.1em;
+    }
+
+    @media (max-width: 700px) {
+      .intro-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+      .intro-visual { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Nav injected by nav.js -->
+
+  <main class="page-main">
+
+    <!-- HERO / PORTADA -->
+    <section class="hero">
+      <canvas class="hero-canvas" id="starsCanvas"></canvas>
+      <div class="deco-blob b1"></div>
+      <div class="deco-blob b2"></div>
+      <div class="deco-blob b3"></div>
+
+      <div class="hero-content">
+        <div class="hero-eyebrow fade-up">
+          <span>🌌</span> Biología · Cosmología · Matemáticas
+        </div>
+
+        <h1 class="hero-title fade-up">
+          ¿De dónde<br>
+          <span class="line-accent">venimos?</span>
+        </h1>
+
+        <p class="hero-desc fade-up">
+          Un viaje desde el Big Bang hasta el código genético del ser humano.
+          Exploramos las grandes teorías científicas y filosóficas que intentan
+          responder la pregunta más profunda de la biología: el origen de la vida.
+        </p>
+
+        <div class="hero-actions fade-up">
+          <a href="bigbang.html" class="btn-primary">
+            💥 Comenzar exploración
+          </a>
+          <a href="#temas" class="btn-secondary">
+            Ver todos los temas →
+          </a>
+        </div>
+      </div>
+
+      <div class="scroll-hint">
+        <span class="arrow">↓</span>
+        Explorar
+      </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="intro-section" id="intro">
+      <div class="intro-inner">
+        <div class="intro-text">
+          <p class="section-label">📖 Introducción</p>
+          <h2>La pregunta que define a la humanidad</h2>
+          <p>
+            Desde que el ser humano tiene conciencia, ha intentado comprender
+            su propio origen. ¿Fue un proceso natural de miles de millones de años?
+            ¿Intervino una fuerza creadora? ¿Llegó la vida desde el espacio?
+          </p>
+          <p>
+            La ciencia moderna ha desarrollado teorías fascinantes que, respaldadas
+            por experimentos concretos, nos dan una imagen cada vez más clara de
+            cómo pudo haber surgido la vida en la Tierra hace aproximadamente
+            <strong>3,800 millones de años</strong>.
+          </p>
+          <p>
+            Además, las matemáticas han resultado ser una herramienta indispensable
+            para descifrar el lenguaje más complejo jamás descubierto: el genoma humano,
+            con sus <strong>3,200 millones de pares de bases</strong>.
+          </p>
+          <div class="intro-badges">
+            <span class="badge">🔭 Cosmología</span>
+            <span class="badge">🧪 Bioquímica</span>
+            <span class="badge">⚗️ Experimentos</span>
+            <span class="badge">✝️ Filosofía</span>
+            <span class="badge">🧬 Genómica</span>
+            <span class="badge">📐 Matemáticas</span>
+          </div>
+        </div>
+        <div class="intro-visual">
+          <div class="dna-visual">🧬</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOPICS GRID -->
+    <section class="topics-section" id="temas">
+      <p class="section-label">🗂️ Contenido del sitio</p>
+      <h2 class="section-title">Explora los temas</h2>
+      <p class="section-desc">
+        Cinco grandes áreas del conocimiento que abordan el origen de la vida
+        desde perspectivas científicas, experimentales y filosóficas.
+      </p>
+
+      <div class="topics-grid">
+
+        <a href="bigbang.html" class="topic-card fade-up"
+          style="--card-accent: linear-gradient(90deg,#ff6600,#ff9900)">
+          <div class="card-icon">💥</div>
+          <div class="card-label">Cosmología</div>
+          <div class="card-title">Teoría del Big Bang</div>
+          <div class="card-desc">
+            Hace 13,800 millones de años, el universo comenzó de una singularidad
+            infinitamente densa. Descubre cómo de esa explosión surgieron los
+            elementos esenciales para la vida.
+          </div>
+          <span class="card-arrow">Explorar →</span>
+        </a>
+
+        <a href="oparin.html" class="topic-card fade-up"
+          style="--card-accent: linear-gradient(90deg,#00aa44,#00ffaa)">
+          <div class="card-icon">🧪</div>
+          <div class="card-label">Bioquímica</div>
+          <div class="card-title">Caldo Nutritivo de Oparin</div>
+          <div class="card-desc">
+            Alexander Oparin propuso que los océanos primitivos fueron un
+            "caldo primordial" donde moléculas orgánicas se combinaron hasta
+            formar las primeras células.
+          </div>
+          <span class="card-arrow">Explorar →</span>
+        </a>
+
+        <a href="miller.html" class="topic-card fade-up"
+          style="--card-accent: linear-gradient(90deg,#0066ff,#00c8ff)">
+          <div class="card-icon">⚗️</div>
+          <div class="card-label">Experimentación</div>
+          <div class="card-title">Experimento de Miller y Urey</div>
+          <div class="card-desc">
+            En 1953, Stanley Miller y Harold Urey demostraron en laboratorio
+            que aminoácidos —bloques de la vida— pueden surgir de condiciones
+            similares a la Tierra primitiva.
+          </div>
+          <span class="card-arrow">Explorar →</span>
+        </a>
+
+        <a href="creacionismo.html" class="topic-card fade-up"
+          style="--card-accent: linear-gradient(90deg,#aa44ff,#ff44aa)">
+          <div class="card-icon">✝️</div>
+          <div class="card-label">Filosofía & Religión</div>
+          <div class="card-title">Teoría Creacionista</div>
+          <div class="card-desc">
+            Para millones de personas en el mundo, la vida es resultado de
+            un acto creador divino. Exploramos los fundamentos y variantes
+            del creacionismo y el diseño inteligente.
+          </div>
+          <span class="card-arrow">Explorar →</span>
+        </a>
+
+        <a href="matematicas.html" class="topic-card fade-up"
+          style="--card-accent: linear-gradient(90deg,#ffaa00,#ff6600)">
+          <div class="card-icon">🧬</div>
+          <div class="card-label">Matemáticas & Genómica</div>
+          <div class="card-title">Matemáticas en el Genoma Humano</div>
+          <div class="card-desc">
+            El Proyecto Genoma Humano no habría sido posible sin álgebra
+            lineal, probabilidad, bioinformática y teoría de la información.
+            Un encuentro entre números y ADN.
+          </div>
+          <span class="card-arrow">Explorar →</span>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- QUOTE -->
+    <section class="quote-section">
+      <blockquote class="big-quote">
+        "La ciencia no solo es compatible con la espiritualidad;
+        es una fuente profunda de la misma."
+      </blockquote>
+      <p class="quote-attr">— Carl Sagan, Cosmos</p>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">🌌 Origen de la Vida</div>
+      <div class="footer-links">
+        <a href="bigbang.html">Big Bang</a>
+        <a href="oparin.html">Caldo de Oparin</a>
+        <a href="miller.html">Miller & Urey</a>
+        <a href="creacionismo.html">Creacionismo</a>
+        <a href="matematicas.html">Matemáticas & ADN</a>
+      </div>
+      <p class="footer-note">Proyecto educativo · Biología y Cosmología · 2025</p>
+    </div>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script src="js/stars.js"></script>
+  <script>
+    initStars('starsCanvas');
+
+    // Fade-up on scroll
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) e.target.classList.add('fade-up');
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.topic-card').forEach(el => {
+      el.classList.remove('fade-up');
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>

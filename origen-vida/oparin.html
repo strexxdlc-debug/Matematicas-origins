@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Caldo Nutritivo de Oparin — Origen de la Vida</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <style>
+    .content-hero {
+      background: linear-gradient(180deg, #020b06 0%, #050f0a 100%);
+      padding-top: 6rem;
+      border-bottom: 1px solid var(--edge);
+      position: relative;
+      overflow: hidden;
+    }
+    .content-hero::before {
+      content: '🧪';
+      position: absolute;
+      right: 8%;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: clamp(6rem, 15vw, 14rem);
+      opacity: 0.12;
+      pointer-events: none;
+      filter: blur(2px);
+    }
+    .content-hero h1 em {
+      background: linear-gradient(90deg, var(--dna), #00ff44);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .molecule-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin: 2rem 0;
+    }
+
+    .mol-card {
+      background: var(--panel);
+      border: 1px solid var(--edge);
+      border-radius: 10px;
+      padding: 1.25rem;
+      text-align: center;
+    }
+
+    .mol-card .mol-icon {
+      font-size: 2.2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .mol-card .mol-name {
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .mol-card .mol-desc {
+      font-size: 0.8rem;
+      color: var(--text-faint);
+    }
+
+    .process-flow {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0;
+      margin: 2rem 0;
+      align-items: stretch;
+    }
+
+    .process-step {
+      flex: 1;
+      min-width: 150px;
+      background: var(--panel);
+      border: 1px solid var(--edge);
+      padding: 1.25rem;
+      position: relative;
+      text-align: center;
+    }
+
+    .process-step:not(:last-child)::after {
+      content: '→';
+      position: absolute;
+      right: -12px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 1;
+      color: var(--dna);
+      font-size: 1.2rem;
+    }
+
+    .process-step .ps-num {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--dna);
+      letter-spacing: 0.1em;
+      margin-bottom: 0.4rem;
+    }
+
+    .process-step .ps-title {
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    @media (max-width: 600px) {
+      .process-flow { flex-direction: column; }
+      .process-step::after { display: none; }
+    }
+  </style>
+</head>
+<body>
+<main class="page-main">
+
+  <header class="content-hero">
+    <div style="max-width:1200px;margin:0 auto;padding:0 2rem 4rem;">
+      <div class="page-eyebrow">
+        <span>🧪</span> Bioquímica · Teoría Abiogénica
+      </div>
+      <h1>Caldo Nutritivo <em>de Oparin</em></h1>
+      <p class="lead">
+        En 1924, el bioquímico soviético Alexander Ivanovich Oparin propuso que la vida
+        no fue un milagro repentino, sino el resultado lento y gradual de reacciones
+        químicas en los océanos primitivos de la Tierra — el llamado "caldo primordial".
+      </p>
+    </div>
+  </header>
+
+  <div class="article-body">
+    <article class="article-content">
+
+      <div class="stats-row">
+        <div class="stat-card">
+          <div class="stat-num">1924</div>
+          <div class="stat-label">Año de la propuesta</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">4.0</div>
+          <div class="stat-label">Mil Ma · Tierra primitiva</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">20+</div>
+          <div class="stat-label">Aminoácidos en la vida</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">≈300°C</div>
+          <div class="stat-label">Temperatura oceánica est.</div>
+        </div>
+      </div>
+
+      <h2>Alexander Oparin y su teoría</h2>
+      <p>
+        Alexander Oparin (1894–1980) fue un bioquímico soviético que revolucionó el pensamiento
+        sobre el origen de la vida. En su libro <strong>"El origen de la vida"</strong> (1924),
+        argumentó que la vida surgió gradualmente de sustancias inorgánicas en un proceso
+        puramente químico y físico, sin necesidad de intervención sobrenatural.
+      </p>
+      <p>
+        Oparin partió de una premisa radical para su época: que la diferencia entre materia
+        viva y no viva es de <strong>grado de complejidad química</strong>, no de naturaleza esencial.
+        La vida sería el resultado de la autoorganización progresiva de la materia.
+      </p>
+
+      <div class="callout">
+        <div class="callout-label">📖 Contexto histórico</div>
+        <p>
+          En la misma época, el biólogo británico J.B.S. Haldane llegó independientemente a
+          conclusiones similares. Por eso a veces se habla de la hipótesis Oparin-Haldane,
+          considerada el fundamento de la bioquímica evolutiva moderna.
+        </p>
+      </div>
+
+      <h2>La Tierra primitiva según Oparin</h2>
+      <p>
+        Oparin describió la atmósfera de la Tierra primitiva como <strong>reductora</strong>
+        (sin oxígeno libre), compuesta principalmente de:
+      </p>
+
+      <div class="molecule-grid">
+        <div class="mol-card">
+          <div class="mol-icon">💧</div>
+          <div class="mol-name">Vapor de agua (H₂O)</div>
+          <div class="mol-desc">Principal componente. Al condensarse, llenó los océanos.</div>
+        </div>
+        <div class="mol-card">
+          <div class="mol-icon">🔥</div>
+          <div class="mol-name">Metano (CH₄)</div>
+          <div class="mol-desc">Fuente de carbono para la síntesis de moléculas orgánicas.</div>
+        </div>
+        <div class="mol-card">
+          <div class="mol-icon">⚡</div>
+          <div class="mol-name">Amoniaco (NH₃)</div>
+          <div class="mol-desc">Fuente de nitrógeno. Esencial para formar aminoácidos.</div>
+        </div>
+        <div class="mol-card">
+          <div class="mol-icon">🌋</div>
+          <div class="mol-name">Hidrógeno (H₂)</div>
+          <div class="mol-desc">Gas ligero abundante en la atmósfera primitiva.</div>
+        </div>
+        <div class="mol-card">
+          <div class="mol-icon">☁️</div>
+          <div class="mol-name">CO₂ / CO</div>
+          <div class="mol-desc">Dióxido y monóxido de carbono de erupciones volcánicas.</div>
+        </div>
+      </div>
+
+      <h2>El proceso del caldo primordial</h2>
+      <p>
+        Oparin propuso que la energía ultravioleta del Sol y las descargas eléctricas de
+        las tormentas catalizaron reacciones entre esos gases, produciendo las primeras
+        moléculas orgánicas que cayeron a los océanos y se fueron concentrando.
+      </p>
+
+      <div class="process-flow">
+        <div class="process-step">
+          <div class="ps-num">PASO 01</div>
+          <div class="ps-title">Atmósfera reductora con CH₄, NH₃, H₂O</div>
+        </div>
+        <div class="process-step">
+          <div class="ps-num">PASO 02</div>
+          <div class="ps-title">Energía: rayos UV y descargas eléctricas</div>
+        </div>
+        <div class="process-step">
+          <div class="ps-num">PASO 03</div>
+          <div class="ps-title">Síntesis de moléculas orgánicas simples</div>
+        </div>
+        <div class="process-step">
+          <div class="ps-num">PASO 04</div>
+          <div class="ps-title">Acumulación en océanos: caldo primordial</div>
+        </div>
+        <div class="process-step">
+          <div class="ps-num">PASO 05</div>
+          <div class="ps-title">Formación de coacervados proto-celulares</div>
+        </div>
+      </div>
+
+      <h2>Los Coacervados</h2>
+      <p>
+        La contribución más original de Oparin fue el concepto de <strong>coacervados</strong>:
+        gotas de moléculas orgánicas que se agrupan espontáneamente, formando una membrana
+        primitiva que las separa del entorno.
+      </p>
+      <p>
+        Estas estructuras no eran células vivas, pero exhibían propiedades "proto-celulares":
+        podían absorber moléculas del medio, crecer, dividirse y mostrar cierta
+        organización interna. Oparin consideró a los coacervados como el puente entre
+        la química y la biología.
+      </p>
+
+      <div class="callout dna">
+        <div class="callout-label">🔬 Experimento de Oparin</div>
+        <p>
+          Oparin demostró en laboratorio que mezclas de proteínas y polisacáridos
+          en agua forman coacervados espontáneamente. Estas gotitas pueden incorporar
+          enzimas y realizar reacciones químicas en su interior — imitando funciones
+          celulares básicas.
+        </p>
+      </div>
+
+      <h2>Críticas y limitaciones</h2>
+      <p>
+        La teoría de Oparin, aunque revolucionaria, tiene puntos débiles:
+      </p>
+      <ul>
+        <li>No explica el <strong>origen de la información genética</strong> (ARN y ADN).</li>
+        <li>La composición exacta de la atmósfera primitiva es debatida; estudios recientes
+        sugieren que era menos reductora de lo que Oparin asumió.</li>
+        <li>Los coacervados no se auto-replican, lo que los aleja significativamente de
+        la definición de "vida".</li>
+        <li>No resuelve el problema del huevo o la gallina: ¿qué vino primero,
+        las proteínas o los ácidos nucleicos?</li>
+      </ul>
+
+      <h2>Legado</h2>
+      <p>
+        A pesar de sus limitaciones, la hipótesis de Oparin fue <strong>el punto de
+        partida de toda la bioquímica evolutiva moderna</strong>. Inspiró directamente
+        el experimento de Miller y Urey (1953), que validó experimentalmente la idea
+        central de que los aminoácidos pueden surgir de gases inorgánicos bajo condiciones
+        de la Tierra primitiva.
+      </p>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="t-date">1924</div>
+          <div class="t-title">Oparin publica "El origen de la vida"</div>
+          <p>Propone por primera vez la hipótesis del caldo primordial y la evolución química.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="t-date">1929</div>
+          <div class="t-title">Haldane propone idea similar independientemente</div>
+          <p>El bioquímico británico llega a conclusiones análogas, consolidando el modelo.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="t-date">1953</div>
+          <div class="t-title">Experimento de Miller y Urey</div>
+          <p>Primera confirmación experimental de la síntesis abiótica de aminoácidos.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="t-date">1970s</div>
+          <div class="t-title">Teoría del Mundo ARN</div>
+          <p>Evolución de las ideas de Oparin: el ARN como primera molécula auto-replicante.</p>
+        </div>
+      </div>
+
+    </article>
+
+    <aside class="article-sidebar">
+      <div class="sidebar-card">
+        <h4>📑 En esta página</h4>
+        <nav class="sidebar-toc">
+          <a href="#">Oparin y su teoría</a>
+          <a href="#">La Tierra primitiva</a>
+          <a href="#">El proceso</a>
+          <a href="#">Los Coacervados</a>
+          <a href="#">Críticas</a>
+          <a href="#">Legado</a>
+        </nav>
+      </div>
+      <div class="sidebar-card">
+        <h4>🗂️ Otros temas</h4>
+        <nav class="sidebar-nav-links">
+          <a href="bigbang.html"><span class="nav-dot" style="background:var(--amber)"></span>Big Bang</a>
+          <a href="miller.html"><span class="nav-dot" style="background:var(--cosmic)"></span>Miller & Urey</a>
+          <a href="creacionismo.html"><span class="nav-dot" style="background:#aa44ff"></span>Creacionismo</a>
+          <a href="matematicas.html"><span class="nav-dot" style="background:var(--amber)"></span>Matemáticas & ADN</a>
+        </nav>
+      </div>
+    </aside>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">🌌 Origen de la Vida</div>
+    <div class="footer-links">
+      <a href="index.html">Inicio</a>
+      <a href="bigbang.html">Big Bang</a>
+      <a href="miller.html">Miller & Urey</a>
+      <a href="creacionismo.html">Creacionismo</a>
+      <a href="matematicas.html">Matemáticas & ADN</a>
+    </div>
+    <p class="footer-note">Proyecto educativo · Biología y Cosmología · 2025</p>
+  </div>
+</footer>
+
+<script src="js/nav.js"></script>
+</body>
+</html>

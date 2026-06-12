@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Experimento de Miller y Urey — Origen de la Vida</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <style>
+    .content-hero {
+      background: linear-gradient(180deg, #020509 0%, #050a10 100%);
+      padding-top: 6rem;
+      border-bottom: 1px solid var(--edge);
+      position: relative;
+      overflow: hidden;
+    }
+    .content-hero::before {
+      content: '⚗️';
+      position: absolute;
+      right: 8%; top: 50%;
+      transform: translateY(-50%);
+      font-size: clamp(6rem, 15vw, 14rem);
+      opacity: 0.12;
+      pointer-events: none;
+      filter: blur(2px);
+    }
+    .content-hero h1 em {
+      background: linear-gradient(90deg, var(--cosmic), var(--plasma));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* Experiment diagram */
+    .apparatus {
+      background: var(--deep);
+      border: 1px solid var(--edge);
+      border-radius: 12px;
+      padding: 2rem;
+      margin: 2rem 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+
+    .flask {
+      background: var(--panel);
+      border: 1px solid var(--edge);
+      border-radius: 10px;
+      padding: 1.5rem;
+      text-align: center;
+    }
+
+    .flask .flask-icon { font-size: 2.5rem; margin-bottom: 0.75rem; }
+    .flask .flask-title { font-weight: 600; margin-bottom: 0.5rem; font-size: 0.95rem; }
+    .flask .flask-contents { font-size: 0.82rem; color: var(--text-dim); font-family: var(--font-mono); line-height: 1.7; }
+
+    .amino-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 0.75rem;
+      margin: 1.5rem 0;
+    }
+
+    .amino-chip {
+      background: var(--panel);
+      border: 1px solid var(--edge);
+      border-left: 3px solid var(--cosmic);
+      border-radius: 6px;
+      padding: 0.6rem 0.8rem;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+    }
+
+    .amino-chip .aa-name { color: var(--text); font-weight: 500; }
+    .amino-chip .aa-type { font-size: 0.68rem; color: var(--text-faint); margin-top: 0.15rem; }
+
+    @media (max-width: 600px) {
+      .apparatus { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+<main class="page-main">
+
+  <header class="content-hero">
+    <div style="max-width:1200px;margin:0 auto;padding:0 2rem 4rem;">
+      <div class="page-eyebrow">
+        <span>⚗️</span> Química · Experimentación · 1953
+      </div>
+      <h1>Experimento de <em>Miller y Urey</em></h1>
+      <p class="lead">
+        En mayo de 1953, en la Universidad de Chicago, un estudiante de posgrado
+        llamado Stanley Miller realizó el experimento más famoso en la historia de
+        la biología. En una semana, creó los bloques fundamentales de la vida
+        desde cero.
+      </p>
+    </div>
+  </header>
+
+  <div class="article-body">
+    <article class="article-content">
+
+      <div class="stats-row">
+        <div class="stat-card">
+          <div class="stat-num">1953</div>
+          <div class="stat-label">Año del experimento</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">7</div>
+          <div class="stat-label">Días de duración</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">25+</div>
+          <div class="stat-label">Aminoácidos producidos</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">2008</div>
+          <div class="stat-label">Reanálisis exitoso</div>
+        </div>
+      </div>
+
+      <h2>El contexto: una apuesta atrevida</h2>
+      <p>
+        Stanley Miller era un estudiante de doctorado cuando asistió a una conferencia
+        del Premio Nobel Harold Urey, quien especulaba sobre la posibilidad de sintetizar
+        moléculas orgánicas a partir de una atmósfera primitiva. Miller se acercó a Urey
+        con una propuesta: <strong>hagamos el experimento</strong>.
+      </p>
+      <p>
+        Urey dudó — pensaba que podría tomar años. Miller lo hizo en una semana.
+        El resultado sacudió al mundo científico y transformó para siempre la forma
+        en que entendemos el origen de la vida.
+      </p>
+
+      <div class="callout amber">
+        <div class="callout-label">⚡ El momento clave</div>
+        <p>
+          Cuando Miller examinó el contenido del matraz colector después de solo una semana,
+          descubrió que el 15% del carbono original se había convertido en compuestos orgánicos.
+          Había creado aminoácidos — las piezas que forman las proteínas de todos los seres vivos.
+        </p>
+      </div>
+
+      <h2>El aparato experimental</h2>
+      <p>
+        Miller construyó un sistema cerrado de dos matraces de vidrio conectados mediante
+        tubos, diseñado para simular el ciclo del agua y la atmósfera en la Tierra primitiva.
+      </p>
+
+      <div class="apparatus">
+        <div class="flask">
+          <div class="flask-icon">🌋</div>
+          <div class="flask-title">Matraz de simulación atmosférica</div>
+          <div class="flask-contents">
+            CH₄ — Metano<br>
+            NH₃ — Amoniaco<br>
+            H₂ — Hidrógeno<br>
+            H₂O — Vapor de agua<br>
+            ⚡ Electrodos de tungsteno<br>
+            (simulan rayos)
+          </div>
+        </div>
+        <div class="flask">
+          <div class="flask-icon">🌊</div>
+          <div class="flask-title">Matraz colector (océano primitivo)</div>
+          <div class="flask-contents">
+            Agua líquida calentada<br>
+            Simula los océanos<br>
+            Recoge compuestos<br>
+            orgánicos formados<br>
+            Condensador de enfriamiento<br>
+            (ciclo del agua)
+          </div>
+        </div>
+      </div>
+
+      <h3>Procedimiento paso a paso</h3>
+      <ol>
+        <li>Se llenó el matraz inferior con <strong>agua destilada</strong> y se calentó para producir vapor.</li>
+        <li>El vapor circuló hacia el matraz superior que contenía la mezcla de gases (CH₄, NH₃, H₂).</li>
+        <li>Electrodos de tungsteno generaron <strong>chispas eléctricas continuas</strong> (equivalentes a relámpagos) durante toda la semana.</li>
+        <li>Los gases reaccionaron y los productos se condensaron, regresando al matraz inferior.</li>
+        <li>Tras una semana, el agua del colector tenía un color <strong>café rojizo</strong> — señal de compuestos orgánicos.</li>
+        <li>Miller analizó el contenido con cromatografía de papel.</li>
+      </ol>
+
+      <h2>Resultados: los aminoácidos detectados</h2>
+      <p>
+        El análisis original de 1953 detectó varios aminoácidos. Cuando en 2008 el equipo del
+        Dr. Jeffrey Bada reanalizó las muestras preservadas de Miller usando cromatografía
+        de alta resolución moderna, encontró aún más compuestos de los que Miller reportó:
+      </p>
+
+      <div class="amino-grid">
+        <div class="amino-chip">
+          <div class="aa-name">Glicina</div>
+          <div class="aa-type">Esencial para proteínas</div>
+        </div>
+        <div class="amino-chip">
+          <div class="aa-name">Alanina</div>
+          <div class="aa-type">Uno de los más comunes</div>
+        </div>
+        <div class="amino-chip">
+          <div class="aa-name">Ácido aspártico</div>
+          <div class="aa-type">Neurotransmisor</div>
+        </div>
+        <div class="amino-chip">
+          <div class="aa-name">Ácido glutámico</div>
+          <div class="aa-type">Metabolismo celular</div>
+        </div>
+        <div class="amino-chip">
+          <div class="aa-name">Valina</div>
+          <div class="aa-type">Aminoácido esencial</div>
+        </div>
+        <div class="amino-chip">
+          <div class="aa-name">Leucina</div>
+          <div class="aa-type">Síntesis proteínas</div>
+        </div>
+        <div class="amino-chip">
+          <div class="aa-name">Serina</div>
+          <div class="aa-type">Metabolismo de lípidos</div>
+        </div>
+        <div class="amino-chip">
+          <div class="aa-name">Ácido α-aminoisobutírico</div>
+          <div class="aa-type">No proteogénico</div>
+        </div>
+        <div class="amino-chip">
+          <div class="aa-name">β-Alanina</div>
+          <div class="aa-type">Precursor del CoA</div>
+        </div>
+        <div class="amino-chip">
+          <div class="aa-name">Norvalina</div>
+          <div class="aa-type">Análogo de leucina</div>
+        </div>
+      </div>
+
+      <div class="eq-block">
+        CH₄ + NH₃ + H₂O + H₂ + ⚡ → Aminoácidos + Compuestos orgánicos
+        <span class="eq-label">Reacción simplificada del experimento de Miller-Urey</span>
+      </div>
+
+      <h2>Importancia del experimento</h2>
+      <p>
+        El experimento de Miller-Urey fue el <strong>primer respaldo experimental</strong>
+        a la hipótesis de Oparin-Haldane. Demostró algo que antes era solo especulación teórica:
+        que los componentes básicos de la vida pueden surgir espontáneamente de compuestos
+        inorgánicos simples bajo condiciones similares a las de la Tierra primitiva.
+      </p>
+      <p>
+        El resultado fue tan impactante que la revista <em>Science</em> lo publicó apenas meses
+        después, en mayo de 1953 — el mismo año en que Watson y Crick describieron la
+        doble hélice del ADN.
+      </p>
+
+      <div class="callout dna">
+        <div class="callout-label">🧬 Conexión biológica</div>
+        <p>
+          De los 20 aminoácidos que utilizan los seres vivos para construir proteínas,
+          al menos 13 han sido detectados en variantes del experimento Miller-Urey
+          o en meteoritos carbonosos como el meteorito de Murchison.
+        </p>
+      </div>
+
+      <h2>Críticas y revisiones</h2>
+      <p>
+        El experimento no está libre de críticas:
+      </p>
+      <ul>
+        <li>La composición exacta de la atmósfera primitiva es debatida; modelos más recientes
+        sugieren que tenía más CO₂ y N₂, y menos CH₄ y NH₃.</li>
+        <li>Produce aminoácidos, pero no explica cómo se polimerizaron en proteínas funcionales.</li>
+        <li>No resuelve el origen de los ácidos nucleicos (ADN/ARN) ni del código genético.</li>
+        <li>Las condiciones del experimento son artificialmente controladas.</li>
+      </ul>
+      <p>
+        Sin embargo, estas críticas no invalidan el resultado central: <strong>los aminoácidos
+        se forman abiótica y espontáneamente</strong>. Los debates son sobre el "cómo" de la
+        Tierra primitiva, no sobre si la síntesis es posible.
+      </p>
+
+      <h2>Variantes y experimentos posteriores</h2>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Investigador / Año</th>
+            <th>Modificación</th>
+            <th>Resultado adicional</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Oró, 1961</td>
+            <td>Añadió HCN y NH₃ en agua caliente</td>
+            <td>Síntesis de adenina (base del ADN y ARN)</td>
+          </tr>
+          <tr>
+            <td>Fox, 1958</td>
+            <td>Calentó aminoácidos secos</td>
+            <td>Formación de "proteinoides" (polímeros proteicos)</td>
+          </tr>
+          <tr>
+            <td>Bada et al., 2008</td>
+            <td>Reanálisis con HPLC moderno</td>
+            <td>22 aminoácidos, incluyendo 10 no reportados por Miller</td>
+          </tr>
+          <tr>
+            <td>Parker et al., 2011</td>
+            <td>Atmósfera con volcanes activos</td>
+            <td>Mayor producción con H₂S añadido</td>
+          </tr>
+        </tbody>
+      </table>
+
+    </article>
+
+    <aside class="article-sidebar">
+      <div class="sidebar-card">
+        <h4>📑 En esta página</h4>
+        <nav class="sidebar-toc">
+          <a href="#">El contexto</a>
+          <a href="#">El aparato</a>
+          <a href="#">Resultados</a>
+          <a href="#">Importancia</a>
+          <a href="#">Críticas</a>
+          <a href="#">Variantes</a>
+        </nav>
+      </div>
+      <div class="sidebar-card">
+        <h4>🗂️ Otros temas</h4>
+        <nav class="sidebar-nav-links">
+          <a href="bigbang.html"><span class="nav-dot" style="background:var(--amber)"></span>Big Bang</a>
+          <a href="oparin.html"><span class="nav-dot" style="background:var(--dna)"></span>Caldo de Oparin</a>
+          <a href="creacionismo.html"><span class="nav-dot" style="background:#aa44ff"></span>Creacionismo</a>
+          <a href="matematicas.html"><span class="nav-dot" style="background:var(--amber)"></span>Matemáticas & ADN</a>
+        </nav>
+      </div>
+    </aside>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">🌌 Origen de la Vida</div>
+    <div class="footer-links">
+      <a href="index.html">Inicio</a>
+      <a href="bigbang.html">Big Bang</a>
+      <a href="oparin.html">Oparin</a>
+      <a href="creacionismo.html">Creacionismo</a>
+      <a href="matematicas.html">Matemáticas & ADN</a>
+    </div>
+    <p class="footer-note">Proyecto educativo · Biología y Cosmología · 2025</p>
+  </div>
+</footer>
+
+<script src="js/nav.js"></script>
+</body>
+</html>
